@@ -1,0 +1,59 @@
+.WelcomeEndcontent {
+    width: 100%;
+    height: 37vh;
+    display: flex;
+    justify-content: center;
+    font-family: montserrat;
+    box-sizing: border-box;
+    background-color: #E8E8E8;
+}
+
+
+.Well-Container {
+    width: 95%;
+    height: 250px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: white;
+}
+
+.Icon-cards {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 350px;
+    height: 100px;
+    gap: 10px;
+}
+
+.Icon-cards img {
+    width: 80px;
+    height: 80px;
+}
+
+.Icon-cards h1 {
+    width: 250px;
+    height: 50px;
+}
+
+#crub {
+    width: 200px;
+    font-size: 27px;
+}
+
+
+#free {
+    width: 250px;
+    font-size: 25px;
+}
+
+#low {
+    width: 250px;
+    font-size: 25px;
+}
+
+#Available {
+    width: 200px;
+    font-size: 25px;
+}

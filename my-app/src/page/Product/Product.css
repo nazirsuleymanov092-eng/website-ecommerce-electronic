@@ -1,0 +1,92 @@
+.product-listt {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    box-sizing: border-box;
+    font-family: montserrat;
+    background-color: #E8E8E8;
+}
+
+.product-cards {
+    width: 95%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 45px;
+    padding-top: 50px;
+}
+
+
+.product-card-content {
+    width: 370px;
+    height: 550px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    gap: 0px;
+    font-family: montserrat;
+    background-color: white;
+    transition: 0.04s;
+    padding: 1px;
+    border-radius: 5px;
+}
+
+.product-card-content:hover {
+    scale: 1.01;
+}
+
+
+.product-body {
+    width: 340px;
+    height: 200px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: column;
+    font-family: montserrat;
+    background-color: rgba(230, 230, 226, 0.977);
+    padding: 15px;
+}
+
+.product-body h3 {
+    text-align: center;
+    width: 330px;
+}
+
+.product-body button {
+    width: 150px;
+    height: 35px;
+    border-radius: 20px;
+    cursor: pointer;
+    background-color: blue;
+    color: white;
+    font-family: montserrat;
+    border: none;
+    transition: 0.4s;
+}
+
+.product-body strong {
+    color: green;
+}
+
+.product-body button:hover {
+    background-color: rgb(42, 25, 170);
+}
+
+
+
+.product-card-content img {
+    width: 100%;
+    object-fit: cover;
+}
+
+.product-title {
+    width: 350px;
+    text-align: center;
+}

@@ -1,0 +1,256 @@
+.Category-container {
+    width: 100%;
+    min-height: 100vh;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #E8E8E8;
+    flex-direction: column;
+}
+
+.Category-main {
+    width: 95%;
+    height: 750px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-color: white;
+    font-family: montserrat;
+
+}
+
+.category-tags {
+    width: 93%;
+    height: 650px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.cat-tag-one {
+    width: 100%;
+    height: 300px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+.cat-tag-two {
+    width: 100%;
+    height: 300px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+
+
+.CatCards {
+    width: 250px;
+    height: 280px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    font-family: montserrat;
+}
+
+.CatCards img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: rgba(0, 0, 0, 0.12) 0px 1px 3px, rgba(0, 0, 0, 0.24) 0px 1px 2px;
+
+}
+
+.CatCards img:hover {
+    scale: 1.02;
+    transition: 0.3s;
+}
+
+.CatCards button {
+    width: 240px;
+    height: 40px;
+    font-family: montserrat;
+    font-weight: bold;
+    font-size: 20px;
+    cursor: pointer;
+    border: transparent;
+    background-color: white;
+}
+
+
+.CatCards-two {
+    width: 250px;
+    height: 280px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    font-family: montserrat;
+}
+
+.CatCards-two img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: rgba(0, 0, 0, 0.12) 0px 1px 3px, rgba(0, 0, 0, 0.24) 0px 1px 2px;
+}
+
+.CatCards-two img:hover {
+    scale: 1.02;
+    transition: 0.3s;
+}
+
+.CatCards-two button {
+    width: 240px;
+    height: 40px;
+    font-family: montserrat;
+    font-weight: bold;
+    font-size: 20px;
+    cursor: pointer;
+    border: transparent;
+    background-color: white;
+
+}
+
+.Category-poster-image {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+    box-sizing: border-box;
+}
+
+.Category-image {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 40px;
+    width: 92%;
+    background-color: #ffffff;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    padding: 40px;
+}
+
+.Category-image img {
+    width: 65%;
+    height: 700px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Best Price badge */
+.Category-Best-price {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: #e11d48;
+    color: #fff;
+    padding: 8px 16px;
+    border-radius: 50%;
+    width: 95px;
+    height: 98px;
+    font-weight: 600;
+    font-size: 14px;
+    font-family: montserrat;
+    box-shadow: 0 6px 16px rgba(225, 29, 72, 0.35);
+}
+
+.Category-Best-price h1 {
+    position: absolute;
+    left: 30px;
+    top: 20px;
+    width: 80px;
+}
+
+/* Right side text */
+.hero-right {
+    width: 450px;
+    height: 650px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 20px;
+    gap: 20px;
+    font-family: montserrat;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+
+}
+
+.hero-right h3 {
+    font-size: 20px;
+    margin: 0;
+    color: #1f2937;
+}
+
+.hero-right h1 {
+    font-size: 78px;
+    color: #111827;
+    font-weight: bold;
+}
+
+.subtitle {
+    font-size: 35px;
+    font-weight: bold;
+    width: 350px;
+}
+
+.terms {
+    font-size: 20px;
+    color: #22252b;
+}
+
+/* Shop button */
+.shop-btn {
+    background-color: #7c3aed;
+    color: white;
+    width: 150px;
+    height: 50px;
+    font-size: 15px;
+    border: none;
+    border-radius: 32px;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.shop-btn:hover {
+    background-color: #6d28d9;
+    transform: translateY(-1px);
+}
+
+.shop-btn:active {
+    transform: translateY(0);
+    box-shadow: 0 4px 12px rgba(124, 58, 237, 0.28);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .Category-image {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .hero-right h1 {
+        font-size: 36px;
+    }
+
+    .Category-Best-price {
+        top: 12px;
+        left: 12px;
+        font-size: 13px;
+        padding: 6px 12px;
+    }
+}

@@ -1,0 +1,22 @@
+.top-button {
+    position: fixed;
+    bottom: 20px;
+    /* ən aşağı */
+    right: 20px;
+    /* sağ künc */
+    background-color: #0ea5e9;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    font-size: 20px;
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+    transition: background-color 0.3s;
+    z-index: 3000;
+}
+
+.top-button:hover {
+    background-color: #0284c7;
+}

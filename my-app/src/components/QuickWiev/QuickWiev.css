@@ -1,0 +1,124 @@
+.quick-view-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    font-family: montserrat;
+}
+
+
+.quick-view-modal {
+    background: #fff;
+    padding: 20px;
+    width: 850px;
+    height: 600px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    position: relative;
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    flex-direction: column;
+    font-family: montserrat;
+}
+
+.close-btn {
+    width: 40px;
+    height: 40px;
+    font-weight: bold;
+    border: none;
+    background-color: #8b8b8d;
+    cursor: pointer;
+}
+
+.Qv-content {
+    width: 845px;
+    height: 650px;
+    display: flex;
+    font-family: montserrat;
+}
+
+.qv-left {
+    width: 500px;
+    height: 590px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: montserrat;
+}
+
+.qv-left img {
+    width: 95%;
+    height: 95%;
+    object-fit: cover;
+}
+
+
+
+.qv-right {
+    width: 350px;
+    height: 590px;
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+    gap: 35px;
+    font-family: montserrat;
+}
+
+
+.qv-right h2 {
+    width: 320px;
+    font-size: 30px;
+}
+
+.qv-price {
+    font-weight: bold;
+    font-size: 25px;
+}
+
+.qv-sku {
+    font-size: 13px;
+}
+
+.quantity-control {
+    width: 150px;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    font-family: montserrat;
+}
+
+.quantity-control-text {
+    width: 130px;
+    font-size: 14px;
+    font-family: montserrat;
+
+}
+
+.quantity-control-btnn {
+    width: 130px;
+    height: 50px;
+    gap: 10px;
+    display: flex;
+    align-items: center;
+}
+
+.quantity-control-btnn button {
+    width: 40px;
+    height: 40px;
+}
+
+
+.add-to-cart {
+    width: 310px;
+    height: 43px;
+    font-family: montserrat;
+    background-color: #751FFF;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    border: none;
+}

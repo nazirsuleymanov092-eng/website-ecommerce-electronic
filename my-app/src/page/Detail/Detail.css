@@ -1,0 +1,303 @@
+.product-detail {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 40px;
+    width: 100%;
+    min-height: 90vh;
+    box-sizing: border-box;
+    padding: 20px;
+    font-family: montserrat;
+    background-color: #E8E8E8;
+}
+
+.Detail {
+    width: 95%;
+    min-height: 85vh;
+    display: flex;
+    gap: 20px;
+}
+
+.detail-left {
+    width: 60%;
+    height: 650px;
+    display: flex;
+    justify-content: space-between;
+    background-color: white;
+    padding: 10px;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+}
+
+.detail-image {
+    width: 170px;
+    height: 640px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.detail-image img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px, rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+}
+
+
+.Detail-image-main {
+    width: 100%;
+    height: 640px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.Detail-image-main img {
+    width: 500px;
+    height: 570px;
+    object-fit: cover;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;
+}
+
+
+.detail-right {
+    width: 40%;
+    height: 650px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-color: white;
+    padding: 10px;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+
+}
+
+
+.detail-content {
+    width: 100%;
+    height: 500px;
+}
+
+.detail-content h1 {
+    width: 540px;
+    height: 50px;
+    font-weight: bold;
+    font-size: 25px;
+    display: flex;
+    align-items: center;
+}
+
+.detail-content h2 {
+    width: 350px;
+    height: 70px;
+    color: red;
+    font-size: 40px;
+    display: flex;
+    align-items: center;
+}
+
+.detail-content p {
+    width: 500px;
+    height: 120px;
+    font-size: 20px;
+    text-align: left;
+    color: #585151;
+}
+
+.detail-content h3 {
+    width: 300px;
+    height: 30px;
+    font-size: 20px;
+    color: #353232;
+}
+
+.detail-content strong {
+    width: 500px;
+    height: 30px;
+    display: block;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    color: #353232;
+}
+
+.detail-content h4 {
+    width: 300px;
+    height: 30px;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    color: #454754;
+    font-family: montserrat;
+}
+
+
+.actions {
+    width: 550px;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    font-family: montserrat;
+    background-color: beige;
+}
+
+.action-one {
+    width: 550px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    font-family: montserrat;
+
+}
+
+.action-buy {
+    width: 400px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.action-buy button {
+    width: 300px;
+    height: 40px;
+    cursor: pointer;
+    font-family: montserrat;
+    background-color: green;
+    color: white;
+    font-weight: bold;
+    border-radius: 5px;
+    border: none;
+}
+
+.action-basket {
+    width: 400px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.action-basket button {
+    width: 150px;
+    height: 40px;
+    cursor: pointer;
+    font-family: montserrat;
+    background-color: green;
+    color: white;
+    font-weight: bold;
+    border-radius: 5px;
+    border: none;
+
+}
+
+#favorite {
+    border: none;
+    background-color: #9FA2B2;
+}
+
+
+
+
+.quantity-controlls {
+    display: inline-flex;
+    gap: 12px;
+    align-items: center;
+    margin: 16px 0;
+}
+
+.btn {
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+    border: 1px solid #564848;
+    border-radius: 8px;
+    background: #f8f8f8;
+}
+
+.btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+output {
+    min-width: 32px;
+    text-align: center;
+    font-weight: 600;
+}
+
+.add-btn {
+    padding: 10px 16px;
+    border-radius: 8px;
+    background: #222;
+    color: #fff;
+    border: none;
+}
+
+
+
+/* Detail-two , Detail-two, Detail-two benzer mehsullar */
+.Detail-two {
+    width: 95%;
+    height: 80vh;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+
+.similar-products {
+    width: 95%;
+    height: 70vh;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 30px;
+
+}
+
+
+.similar-card {
+    width: 400px;
+    height: 470px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 6px 12px -2px, rgba(0, 0, 0, 0.3) 0px 3px 7px -3px;
+
+}
+
+.similar-body button {
+    width: 160px;
+    height: 30px;
+    background-color: rgb(50, 50, 240);
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.04s;
+    border-radius: 20px;
+}
+.similar-body button:hover{
+    background-color: rgb(2, 2, 170);
+}
+
+.similar-body {
+    width: 300px;
+    height: 130px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+}

@@ -1,0 +1,46 @@
+.TechShedHelpCenter-container {
+    width: 100%;
+    min-height: 95vh;
+    box-sizing: border-box;
+    font-family: montserrat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.TechShedHelpCenter-main {
+    width: 90%;
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.TechShedHelpCenter-main h1 {
+    width: 600px;
+    height: 80px;
+    font-size: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.MuiAccordion-root {
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+.MuiAccordionSummary-root {
+    background-color: #f9f9f9;
+}
+
+
+.customAccordion {
+    width: 800px;
+    transform: translateX(-99px);
+}

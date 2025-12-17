@@ -1,0 +1,39 @@
+.BrandsContainer {
+  width: 100%;
+  min-height: 40vh;
+  box-sizing: border-box;
+  font-family: montserrat;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 30px;
+  background-color: #E8E8E8;
+}
+
+.BrandsContent {
+  width: 95%;
+  height: 320px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: white;
+}
+
+
+.Brands-icons {
+  width: 90%;
+  height: 200px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+
+}
+
+.Brands-icons img {
+  width: 220px;
+  height: 120px;
+  border: solid 1px gray;
+  object-fit: cover;
+  scale: 0.8;
+}

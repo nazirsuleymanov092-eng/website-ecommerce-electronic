@@ -1,0 +1,148 @@
+.Newsletter-container {
+    width: 100%;
+    min-height: 50vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    font-family: montserrat;
+    background-color: #E8E8E8;
+}
+
+
+.Newsletter-content {
+    font-family: montserrat;
+    width: 95%;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: #751FFF;
+    gap: 30px;
+}
+
+.Newsletter-content h1 {
+    color: white;
+}
+
+.Newsletter-content p {
+    color: white;
+}
+
+
+.input-buton-content {
+    width: 70%;
+    gap: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.input-buton-content input {
+    width: 500px;
+    height: 50px;
+    border-radius: 50px;
+    border: transparent;
+    background-color: #751FFF;
+    border: solid 1px white;
+    transition: 0.05s;
+    padding: 0px 10px;
+}
+
+.input-buton-content input:hover {
+    background-color: #4e06c3;
+}
+
+.input-buton-content input::placeholder {
+    color: #ffffff;
+}
+
+
+
+
+
+
+
+
+.input-buton-content button {
+    width: 200px;
+    height: 50px;
+    border-radius: 50px;
+    background-color: black;
+    color: white;
+    font-family: montserrat;
+    font-weight: bold;
+    border: none;
+    transition: 0.05s;
+}
+
+.input-buton-content button:hover {
+    background-color: rgba(163, 164, 167, 0.979);
+    color: black;
+}
+
+
+
+.checkbox-part {
+    font-weight: bold;
+    font-family: montserrat;
+    color: white;
+    transform: translateX(-200px);
+    position: relative;
+    top: 20px;
+}
+
+.checkbox-part {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    user-select: none;
+}
+
+/* Base checkbox */
+.chek {
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border: 2px solid #8e8e8e;
+    border-radius: 6px;
+    /* yumşaq künc — modern görünüş */
+    position: relative;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* Hover effekti */
+.chek:hover {
+    border-color: #007bff;
+}
+
+/* İç rəngi pseudo-elementlə */
+.chek::before {
+    content: "";
+    position: absolute;
+    inset: 3px;
+    background: transparent;
+    border-radius: 4px;
+    transition: 0.2s;
+}
+
+/* Checked görünüş (gözəl) */
+.chek:checked {
+    border-color: #007bff;
+    background-color: #3dd207;
+}
+
+/* İç işarəsi (tik) */
+.chek:checked::before {
+    background: rgb(204, 3, 3);
+    mask: url('data:image/svg+xml;utf8,<svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path fill="black" d="M6.173 12.252l-3.89-3.89 1.414-1.414 2.475 2.475 5.657-5.657 1.414 1.414z"/></svg>') center / contain no-repeat;
+}
+
+/* Yazı */
+.label-text {
+    font-size: 15px;
+    color: #333;
+}
